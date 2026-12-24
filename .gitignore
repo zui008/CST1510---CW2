@@ -1,5 +1,11 @@
-.DS_Store
 __pycache__/
-*.py[cod]
+*.pyc
+.venv/
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+DATA/app.db
+DATA/users.txt
+.DS_Store
 .ipynb_checkpoints/
 .vscode/
